@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="main">
+    <div class="slider-btns">
+      <button class="btn active" data-index="0">
+        <svg width="22" height="24" viewBox="0 0 22 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11 14.4459C14.3333 19.2865 21 19.2542 21 13.9081C21 9.6054 16.5556 6.37837 11 1C5.44444 6.37837 1 9.6054 1 13.9081C1 19.2542 7.66667 19.2865 11 14.4459Z"
+            stroke="#8D91A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path
+            d="M10.4112 15.3736L7.07821 21.9663C7.02411 22.0735 6.99724 22.1936 7.00022 22.315C7.0032 22.4364 7.03593 22.5549 7.09522 22.659C7.15451 22.7631 7.23834 22.8492 7.33855 22.909C7.43876 22.9687 7.55193 23.0001 7.66704 23H14.333C14.4481 23.0001 14.5612 22.9687 14.6615 22.909C14.7617 22.8492 14.8455 22.7631 14.9048 22.659C14.9641 22.5549 14.9968 22.4364 14.9998 22.315C15.0028 22.1936 14.9759 22.0735 14.9218 21.9663L11.5888 15.3736C11.5321 15.2608 11.4473 15.1664 11.3436 15.1006C11.2398 15.0348 11.1211 15 11 15C10.8789 15 10.7602 15.0348 10.6564 15.1006C10.5527 15.1664 10.4679 15.2608 10.4112 15.3736V15.3736Z"
+            stroke="#8D91A3" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        INFORMATION
+      </button>
+
+      <button class="btn" data-index="1">
+        <svg width="22" height="24" viewBox="0 0 22 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11 14.4459C14.3333 19.2865 21 19.2542 21 13.9081C21 9.6054 16.5556 6.37837 11 1C5.44444 6.37837 1 9.6054 1 13.9081C1 19.2542 7.66667 19.2865 11 14.4459Z"
+            stroke="#8D91A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path
+            d="M10.4112 15.3736L7.07821 21.9663C7.02411 22.0735 6.99724 22.1936 7.00022 22.315C7.0032 22.4364 7.03593 22.5549 7.09522 22.659C7.15451 22.7631 7.23834 22.8492 7.33855 22.909C7.43876 22.9687 7.55193 23.0001 7.66704 23H14.333C14.4481 23.0001 14.5612 22.9687 14.6615 22.909C14.7617 22.8492 14.8455 22.7631 14.9048 22.659C14.9641 22.5549 14.9968 22.4364 14.9998 22.315C15.0028 22.1936 14.9759 22.0735 14.9218 21.9663L11.5888 15.3736C11.5321 15.2608 11.4473 15.1664 11.3436 15.1006C11.2398 15.0348 11.1211 15 11 15C10.8789 15 10.7602 15.0348 10.6564 15.1006C10.5527 15.1664 10.4679 15.2608 10.4112 15.3736V15.3736Z"
+            stroke="#8D91A3" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        RATING INFO
+      </button>
+
+      <button class="btn" data-index="2">
+        <svg width="24" height="22" viewBox="0 0 24 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M23.9899 20.0403L22.4453 5.94854C22.3998 5.51745 22.199 5.11889 21.8817 4.83008C21.5644 4.54127 21.1532 4.38275 20.7278 4.38524H17.1092C16.9013 3.1578 16.2746 2.04469 15.3398 1.24234C14.405 0.439998 13.2221 0 12 0C10.7779 0 9.59503 0.439998 8.66022 1.24234C7.72542 2.04469 7.09873 3.1578 6.89078 4.38524H3.2722C2.8468 4.38275 2.43563 4.54127 2.11833 4.83008C1.80104 5.11889 1.6002 5.51745 1.55472 5.94854L0.0100746 20.0403C-0.0160867 20.2878 0.00884007 20.538 0.0832522 20.775C0.157664 21.012 0.279915 21.2305 0.442144 21.4165C0.603832 21.6007 0.801973 21.748 1.02353 21.8486C1.24508 21.9491 1.48502 22.0007 1.72755 22H22.2724C22.515 22.0007 22.7549 21.9491 22.9765 21.8486C23.198 21.748 23.3962 21.6007 23.5579 21.4165C23.7201 21.2305 23.8423 21.012 23.9167 20.775C23.9912 20.538 24.0161 20.2878 23.9899 20.0403ZM12 1.74302C12.7661 1.74451 13.5102 2.00457 14.116 2.48259C14.7218 2.96061 15.1552 3.62965 15.3485 4.38524H8.65146C8.84478 3.62965 9.27819 2.96061 9.88399 2.48259C10.4898 2.00457 11.2339 1.74451 12 1.74302ZM1.72755 20.2385L3.2722 6.14671H6.81517V8.78892C6.81517 9.02251 6.90621 9.24653 7.06827 9.4117C7.23033 9.57687 7.45012 9.66966 7.67931 9.66966C7.90849 9.66966 8.12829 9.57687 8.29034 9.4117C8.4524 9.24653 8.54345 9.02251 8.54345 8.78892V6.14671H15.4566V8.78892C15.4566 9.02251 15.5476 9.24653 15.7097 9.4117C15.8717 9.57687 16.0915 9.66966 16.3207 9.66966C16.5499 9.66966 16.7697 9.57687 16.9317 9.4117C17.0938 9.24653 17.1848 9.02251 17.1848 8.78892V6.14671H20.7278L22.2724 20.2385H1.72755Z"
+            fill="#8D91A3" />
+        </svg>
+        WHERE TO BUY
+      </button>
+    </div>
+
+    <div class="info-slider">
+      <div class="slide">
+
+        <h2>Information</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+          dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+          commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+          nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+          anim id est laborum.</p>
+      </div>
+
+      <div class="slide">
+        <h2>Rating Info</h2>
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem
+          aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+          Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni
+          dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit
+          amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam
+          aliquam quaerat voluptatem.</p>
+
+      </div>
+
+      <div class="slide">
+        <h2>Where to Buy</h2>
+        <p> But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I
+          will give you a complete account of the system, and expound the actual teachings of the great explorer of the
+          truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it
+          is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that
+          are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself,
+          because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some
+          great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to
+          obtain some advantage from it? But who has any right to find fault
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+  $(document).ready(function () {
+    $('.btn').click(function () {
+      const index = $(this).index(); // получаем индекс кнопки среди соседей
+
+      // Переключаем слайды
+      const slideWidth = $('.main').width();
+      const offset = -index * slideWidth;
+      $('.info-slider').css('transform', 'translateX(' + offset + 'px)');
+
+      // Обновляем классы активных кнопок
+      $('.btn').removeClass('active');
+      $(this).addClass('active');
+    });
+  });
+  </script>
+
+</body>
+
+</html>
